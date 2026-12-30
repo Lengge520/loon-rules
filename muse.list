@@ -1,1 +1,9 @@
-IyBNdXNlIC8gTWV0YSBBSQojIE1haW50YWluZWQgYnkgTGVuZ2dlNTIwCkRPTUFJTi1TVUZGSVgsbXVzZS5haQpET01BSU4tU1VGRklYLG1ldGEuYWkKRE9NQUlOLVNVRkZJWCxtZXRhYWl2bS5jb20KRE9NQUlOLVNVRkZJWCxtdXNlYWkuY29tCkRPTUFJTi1TVUZGSVgsbWV0YWFpdXNlcmNvbnRlbnQuY29tCkRPTUFJTixtZXRhLW9odHRwLWNvbmZpZy1wcm9kLmZhc3RseS1lZGdlLmNvbQpET01BSU4sbWV0YS1vaHR0cC1yZWxheS1wcm9kLmZhc3RseS1lZGdlLmNvbQo=
+# Muse / Meta AI
+# Maintained by Lengge520
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
